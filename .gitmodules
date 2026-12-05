@@ -5,7 +5,7 @@
 [submodule "unitree_rl_lab"]
 	path = unitree_rl_lab
 	url = git@github.com:pavelmino44/unitree_rl_lab.git
-	branch = pavel/go2-modifications
+	branch = go1_modifications
 [submodule "unitree_mujoco"]
 	path = unitree_mujoco
 	url = git@github.com:pavelmino44/unitree_mujoco.git
